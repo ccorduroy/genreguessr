@@ -1,11 +1,3 @@
-Le Duong <lnduong@usc.edu>
-
-Samrit Grover <ssgrover@usc.edu>
-
-Evangelos Neophytou <neophyto@usc.edu>
-
-Caitlin Sullivan <ccsulliv@usc.edu>
-
 # EE 460 Final Project: Music Genre Guesser
 
 ### [goto: Repository Inventory](INVENTORY.md)
